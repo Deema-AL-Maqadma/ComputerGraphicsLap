@@ -124,7 +124,7 @@ The repository covers:
 ### Execution
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/<repo-name>.git
+   git clone https://github.com/Deema-AL-Maqadma/ComputerGraphicsLap.git
    ```
 2. Open the project in your IDE.
 3. Locate the desired file under the `src/` directory:
