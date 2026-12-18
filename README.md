@@ -62,7 +62,7 @@ The repository covers:
   * Permanent identification text using `drawString`.
 
 <div align="center">
-  <img src="screenshots/image1.png" alt="Assignment 1 Output" width="550"/>
+  <img src="screenshots/Assignment1.jpg" alt="Assignment 1 Output" width="550"/>
   <p><em>Figure 1: Assignment 1 Output Showcase</em></p>
 </div>
 
@@ -79,7 +79,8 @@ The repository covers:
   * Student identification header displayed in real-time.
 
 <div align="center">
-  <img src="screenshots/image2.png" alt="Assignment 2 Output" width="550"/>
+  <img src="screenshots/Assignment2a.jpg" alt="Assignment 2 Output" width="550"/>
+  <img src="screenshots/Assignment2b.jpg" alt="Assignment 2 Output" width="550"/>
   <p><em>Figure 2: Assignment 2 Running Animation</em></p>
 </div>
 
@@ -95,7 +96,8 @@ The repository covers:
   4. **GUI Background Selector (1 Mark):** A dedicated `JButton` labeled `"set background"` hooked to `JColorChooser`. Features non-focusable configuration (`setFocusable(false)`) to prevent stealing key focus from the active player.
 
 <div align="center">
-  <img src="screenshots/image3.png" alt="Final Project Application" width="620"/>
+  <img src="screenshots/FinalProjecta.jpg" alt="Final Project Application" width="620"/>
+  <img src="screenshots/FinalProjectb.jpg" alt="Final Project Application" width="620"/>
   <p><em>Figure 3: Final Project Running Application</em></p>
 </div>
 
